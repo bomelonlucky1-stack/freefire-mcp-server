@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: freefire-mcp-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: FREE_FIRE_API_BASE
+        sync: false
+      - key: FREE_FIRE_API_KEY
+        sync: false
