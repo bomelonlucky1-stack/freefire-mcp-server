@@ -1,0 +1,1 @@
+# freefire-mcp-server
